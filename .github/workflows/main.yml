@@ -27,3 +27,10 @@ jobs:
 
     - name: Build Debug APK (Skip Tests)
       run: gradle assembleDebug
+
+    # Langkah BARU: Menyimpan file APK agar bisa di-download
+    - name: Upload APK
+      uses: actions/upload-artifact@v4
+      with:
+        name: Aplikasi-RzKredit-Debug
+        path: app/build/outputs/apk/debug/*.apk
